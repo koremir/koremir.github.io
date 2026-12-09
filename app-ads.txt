@@ -333,7 +333,7 @@ inmobi.com,ec6f6ceb8bb1440ba5455644ec96c275,RESELLER,83e75a7ae333ca9d
 kargo.com,9101,RESELLER,98ccdd9948ed08da
 kargo.com,9186,RESELLER,98ccdd9948ed08da
 kidoz.net,15127,RESELLER,a109366414b7335e
-liftoff.ai,[yourLiftoffPublisherAccountID],DIRECT,c107d686becd2d77
+liftoff.ai,6b185685379020c839a005f3,DIRECT,c107d686becd2d77
 lijit.com,273050,RESELLER,fafdf38b16bf6b2b
 lijit.com,400766,RESELLER,fafdf38b16bf6b2b
 lijit.com,417620,RESELLER,fafdf38b16bf6b2b
